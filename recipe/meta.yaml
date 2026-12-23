@@ -3,7 +3,7 @@
 
 package:
   name: r-discrim
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5832107b42c1210bdc2f3ab78a3bec66fd04fa64d5a35f444b8936125e1b2e92
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
